@@ -3,7 +3,7 @@
 * [Info][info]
 * [Goals][goals]
 * [Authors][authors]
-* [Horny jail] [horny jail]
+* [Horny jail][horny jail]
 
 [home]: https://github.com/TrueJacobG/io-project/wiki
 [info]: https://github.com/TrueJacobG/io-project/wiki/Info
