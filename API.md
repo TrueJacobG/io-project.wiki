@@ -9,7 +9,7 @@
 
 #### Auth:
 | Link | Request Type | Info |
-| --- | --- |
+| :---: | :---: | :---: |
 - auth/login
 - POST
 - body
