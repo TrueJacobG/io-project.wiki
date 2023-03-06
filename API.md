@@ -28,6 +28,6 @@
 #### Expenses:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
-| expense/add | POST | id_event, email, name, amount, type, describtion | 200 or 500 | add expenses to the event
+| expense/add | POST | id_event, email, name, amount, type, description | 200 or 500 | add expenses to the event
 - TODO - delete expenses
 - TODO - sum expenses
