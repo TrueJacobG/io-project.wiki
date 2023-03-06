@@ -4,11 +4,13 @@
 ---
 
 #### Auth:
-| Link | Request Type | Body | Info |
-| :---: | :---: | :---: | :---: |
-| auth/login | POST | email, password_data | used to login
-| 
+| Link | Request Type | Body | Return | Info |
+| :---: | :---: | :---: | :---: | :---: |
+| auth/login | POST | email, password_data | 200 or 404 | used to login
+| auth/register | POST | email, password_data | 200 or 409 | used to register
 
-- auth/login
-- POST
-- body
+
+#### User:
+| Link | Request Type | Body | Return | Info |
+| :---: | :---: | :---: | :---: | :---: |
+| user/:email | GET | - | 200 or 404 | check if user with that email exists in data base
