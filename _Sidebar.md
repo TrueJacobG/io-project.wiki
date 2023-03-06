@@ -1,6 +1,7 @@
 # Menu
 * [Home][home]
 * [Info][info]
+* [Backlog][backlog]
 * [Goals][goals]
 
 ---
@@ -23,3 +24,4 @@
 [testing]: https://github.com/TrueJacobG/io-project/wiki/Testing
 [frontend]: https://github.com/TrueJacobG/io-project/wiki/Frontend
 [backend]: https://github.com/TrueJacobG/io-project/wiki/Backend
+[backlog]: https://github.com/TrueJacobG/io-project/wiki/Backlog
