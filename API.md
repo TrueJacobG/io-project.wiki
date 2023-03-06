@@ -14,20 +14,20 @@
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
 | user/:email | GET | - | 200 (name, surname) or 404 | check if user with that email exists in data base
-# TODO - delete
+- TODO - delete
 
 #### Event:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
 | event/add | POST | name, describtion | 200 (id_event) or 500 | add event to database
 | event/add/user | POST | id_event, email, new_user_email | 200 or 404 | add event to database
-# TODO - delete event
-# TODO - delete user from event
-# TODO - finish event, pay off debts etc.
+- TODO - delete event
+- TODO - delete user from event
+- TODO - finish event, pay off debts etc.
 
 #### Expenses:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
 | expenses/add | POST | id_event, email, name, amount, type, describtion | 200 or 500 | add expenses to the event
-# TODO - delete expenses
-# TODO - sum expenses
+- TODO - delete expenses
+- TODO - sum expenses
