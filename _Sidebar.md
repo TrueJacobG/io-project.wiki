@@ -2,8 +2,16 @@
 * [Home][home]
 * [Info][info]
 * [Goals][goals]
+
+---
+
 * [API][api]
 * [Testing][testing]
+* [Frontend][frontend]
+* [Backend][backend]
+
+---
+
 * [Authors][authors]
 
 
@@ -13,3 +21,5 @@
 [authors]: https://github.com/TrueJacobG/io-project/wiki/Authors
 [api]: https://github.com/TrueJacobG/io-project/wiki/API
 [testing]: https://github.com/TrueJacobG/io-project/wiki/Testing
+[frontend]: https://github.com/TrueJacobG/io-project/wiki/Frontend
+[backend]: https://github.com/TrueJacobG/io-project/wiki/Backend
