@@ -7,17 +7,17 @@
 - Login Page/ Register Page
 
 ### Week 3:
-- Event Logic
+- Event Page - Adding events
 
 ### Week 4:
-- Event Page
+- Event Page - Adding people to events
 
 ---
 
 #### Sprint 2
 
 ### Week 1:
-- Expenses Logic
+- Expenses Page - Adding expenses
 
 ### Week 2:
 - Expenses Page
