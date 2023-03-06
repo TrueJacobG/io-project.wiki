@@ -8,8 +8,10 @@
 ---
 
 #### Auth:
-| Link | Request Type | Info |
+| Link | Request Type | Body | Info |
 | :---: | :---: | :---: |
+| auth/login | POST | email, password_hash/token | used to login
+
 - auth/login
 - POST
 - body
