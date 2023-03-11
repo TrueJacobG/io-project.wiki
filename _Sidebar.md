@@ -10,6 +10,7 @@
 * [Testing][testing]
 * [Frontend][frontend]
 * [Backend][backend]
+* [Database][database]
 
 ---
 
@@ -25,3 +26,4 @@
 [frontend]: https://github.com/TrueJacobG/io-project/wiki/Frontend
 [backend]: https://github.com/TrueJacobG/io-project/wiki/Backend
 [backlog]: https://github.com/TrueJacobG/io-project/wiki/Backlog
+[database]: https://github.com/TrueJacobG/io-project/wiki/Database
