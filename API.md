@@ -6,8 +6,8 @@
 #### Auth:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
-| auth/login | POST | email, password_data | 200 or 404 | used to login
-| auth/register | POST | name, surname, email, password_data | 200 or 409 | used to register, add user to database
+| auth/login | POST | email, auth_data | 200 or 404 | used to login
+| auth/register | POST | username, email, auth_data | 200 or 409 | used to register, add user to database
 
 
 #### User:
