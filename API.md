@@ -6,24 +6,23 @@
 #### Auth:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
-| auth/login | POST | email, auth_data | 200 or 404 | used to login
-| auth/register | POST | username, email, auth_data | 200 or 409 | used to register, add user to database
-
+| auth/login | POST | email, auth_data | 200 {auth_data, username} or 404 {message} | used to login
+| auth/register | POST | username, email, auth_data | 200 {auth_data} or 409 {message} | used to register, add user to database
 
 #### User:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
-| user/:email | GET | - | 200 (name, surname) or 404 | check if user with that email exists in data base
-- TODO - delete
+| user/:email | GET | - | 200 {username} or 404 {message} | check if user with that email exists in data base
+| user/delete | POST | email, auth_data | 200 {} or 404 {message} | check if user with that email exists in data base, then delete
 
 #### Event:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
-| event/add | POST | name, describtion | 200 (id_event) or 500 | add event to database
-| event/add/user | POST | id_event, email, new_user_email | 200 or 404 | add event to database
-- TODO - delete event
-- TODO - delete user from event
-- TODO - finish event, pay off debts etc.
+| event/add | POST | email, auth_data, name, describtion | 200 {id_event} or 4XX {message} | add event to database
+| event/delete | POST | id_event, email, auth_data | 200 {} or 4XX {message} | delete event from database # TO THINK OVER
+| event/add/user | POST | id_event, email, auth_data, new_user_email | 200 {new_user_username} or 404 {message} | add user to event
+| event/delete/user | POST | id_event, email, auth_data, to_delete_user_email | 200 {} or 404 {message} | delete user from event
+| event/finish | POST | id_event, email, auth_data | 200 {} or 404 {message} | finish event, send summary email to every user, archive event
 
 #### Expenses:
 | Link | Request Type | Body | Return | Info |
@@ -31,3 +30,8 @@
 | expense/add | POST | id_event, email, name, amount, type, description | 200 or 500 | add expenses to the event
 - TODO - delete expenses
 - TODO - sum expenses
+
+---
+
+### Error message:
+- f.e. {message: "Wrong event name! {wrongEventName}"}
