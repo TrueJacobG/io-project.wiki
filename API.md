@@ -18,6 +18,7 @@
 #### Event:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
+| event | POST | email, auth_data | 200 {events: list of user events} or 4XX {message} | get list of user events
 | event/add | POST | email, auth_data, name, describtion | 200 {id_event} or 4XX {message} | add event to database, add date before add to database
 | event/delete | POST | id_event, email, auth_data | 200 {} or 4XX {message} | delete event from database # TO THINK OVER
 | event/add/user | POST | id_event, email, auth_data, new_user_email | 200 {new_user_username} or 404 {message} | add user to event
