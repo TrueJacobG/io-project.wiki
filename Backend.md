@@ -4,7 +4,7 @@
 
 ### Validation
 
-####
+#### (Firebase Auth - By Email)
 
 #### Username:
 - min length: 3
@@ -21,6 +21,7 @@
 #### Password:
 - min length: 8
 - max length: 100
+- password == rpassword
 - password strong level: special chars, small big letters, numbers, length
 - hash password (SHA-512)
 
