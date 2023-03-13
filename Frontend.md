@@ -1,7 +1,7 @@
 #### Stack:
 - [React][react]
 - [React Router][reactrouter]
-- [TypeScript][typescsript]
+- [TypeScript][typescript]
 - simple CSS
 
 ##### Utils:
