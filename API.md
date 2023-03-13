@@ -18,7 +18,7 @@
 #### Event:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
-| event/add | POST | email, auth_data, name, describtion | 200 {id_event} or 4XX {message} | add event to database
+| event/add | POST | email, auth_data, name, describtion | 200 {id_event} or 4XX {message} | add event to database, add date before add to database
 | event/delete | POST | id_event, email, auth_data | 200 {} or 4XX {message} | delete event from database # TO THINK OVER
 | event/add/user | POST | id_event, email, auth_data, new_user_email | 200 {new_user_username} or 404 {message} | add user to event
 | event/delete/user | POST | id_event, email, auth_data, to_delete_user_email | 200 {} or 404 {message} | delete user from event
@@ -27,7 +27,7 @@
 #### Expenses:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
-| expense/add | POST | id_event, email, auth_data, name, amount, type, description | 200 {} or 4XX {message} | add expenses to the event
+| expense/add | POST | id_event, email, auth_data, name, amount, type, description | 200 {} or 4XX {message} | add expenses to the event, add date before add to database
 | expense/delete | POST | id_event, email, auth_data | 200 {} or 4XX {message} | delete expenses to the event
 
 ---
