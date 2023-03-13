@@ -13,7 +13,7 @@
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
 | user/:email | GET | - | 200 {username} or 404 {message} | check if user with that email exists in data base
-| user/delete | POST | email, auth_data | 200 {} or 404 {message} | check if user with that email exists in data base, then delete
+| user/delete | POST | email, auth_data | 200 {} or 404 {message} | check if user with that email exists in data base, then delete, delete every event that user owns, if user have unarchived events than delete user is not possible
 
 #### Event:
 | Link | Request Type | Body | Return | Info |
@@ -27,9 +27,8 @@
 #### Expenses:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
-| expense/add | POST | id_event, email, name, amount, type, description | 200 or 500 | add expenses to the event
-- TODO - delete expenses
-- TODO - sum expenses
+| expense/add | POST | id_event, email, auth_data, name, amount, type, description | 200 {} or 4XX {message} | add expenses to the event
+| expense/delete | POST | id_event, email, auth_data | 200 {} or 4XX {message} | delete expenses to the event
 
 ---
 
