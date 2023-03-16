@@ -14,6 +14,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | user/:email | GET | - | 200 {username} or 404 {message} | check if user with that email exists in data base
 | user/delete | POST | email, auth_data | 200 {} or 404 {message} | check if user with that email exists in data base, then delete, delete every event that user owns, if user have unarchived events than delete user is not possible
+// TODO - user/info
 
 #### Event:
 | Link | Request Type | Body | Return | Info |
