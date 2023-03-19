@@ -9,10 +9,10 @@
 
 ## Week 3:
  Login Page and Register Page
-- This week we started implementing our application. We created a login/registration page and connected the database with the backend. We have also implemented a new user registration/login through the application page and saving it to our database.
-##### Week 4:
+- This week we started implementing our application. We created a login/registration page and connected the database with the backend. We can read and write new data to it. We have also implemented a new user registration/login through the application page and saving it to our database.
+## Week 4:
 - Event Page - Adding events
-
+This week we strted creating function for adding new events to aour app, in which users can take part. We made page for it and some easy way ( we have to make it better in future ) for adding new event. We also added information about strength of the password during registration on page.
 
 ## Week 5:
 - Event Page - Adding people to events
