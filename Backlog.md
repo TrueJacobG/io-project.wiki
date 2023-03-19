@@ -1,11 +1,11 @@
 ## Sprint 1
 ### Week 1: Planning
 
-- This week we have been looking for ideas for our project. We focused on making it possible for us to implement all its functionalities and we provided ideas for the environment for its implementation.
+- This week we have been looking for ideas for our project. We focused on making it possible for us to implement all its functionalities and we provided ideas for the environment for its implementation. We also started Github repository where we saved our ideas and where we will share our whole project in future.
 
 ### Week 2: Summing up ideas and selecting theme of the project
 
-- This week we summarized our ideas and chose the one that seemed the most interesting. We also chose the environment for the frontend, backend and database.
+- This week we summarized our ideas and chose the one that seemed the most interesting. We also chose the environment for the frontend, backend and database. We also shared the work for which part of app who will be developing it.
 
 ### Week 3: Login Page and Register Page
 
