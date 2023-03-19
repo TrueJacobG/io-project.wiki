@@ -3,7 +3,7 @@
  Planning
 - This week we have been looking for ideas for our project. We focused on making it possible for us to implement all its functionalities and we provided ideas for the environment for its implementation.
 
-##Week 2:
+## Week 2:
  Summing up ideas and selecting theme of the project
 - This week we summarized our ideas and chose the one that seemed the most interesting. We also chose the environment for the frontend, backend and database.
 
