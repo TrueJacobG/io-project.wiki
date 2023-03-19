@@ -16,7 +16,7 @@
 | *event/:id_event | POST | email, auth_data | 200 {name, description} or 4XX {message} | get event by id
 | *event/add | POST | email, auth_data, name, describtion | 200 {id_event} or 4XX {message} | add event to database, add date before add to database
 | *event/delete | POST | id_event, email, auth_data | 200 {} or 4XX {message} | delete event from database # TO THINK OVER
-| *event/edit | PUT | id_event, email, auth_data, name, description | 200 {} or 4XX {message} | change event to new info
+| event/edit | PUT | id_event, email, auth_data, name, description | 200 {} or 4XX {message} | change event to new info
 | event/add/user | POST | id_event, email, auth_data, new_user_email | 200 {new_user_username} or 404 {message} | add user to event
 | event/delete/user | POST | id_event, email, auth_data, to_delete_user_email | 200 {} or 404 {message} | delete user from event
 | event/finish | POST | id_event, email, auth_data | 200 {} or 404 {message} | finish event, send summary email to every user, archive event
