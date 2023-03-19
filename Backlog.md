@@ -1,34 +1,34 @@
-### Sprint 1
-## Week 1:
+## Sprint 1
+### Week 1:
  Planning
 - This week we have been looking for ideas for our project. We focused on making it possible for us to implement all its functionalities and we provided ideas for the environment for its implementation.
 
-## Week 2:
+### Week 2:
  Summing up ideas and selecting theme of the project
 - This week we summarized our ideas and chose the one that seemed the most interesting. We also chose the environment for the frontend, backend and database.
 
-## Week 3:
+### Week 3:
  Login Page and Register Page
 - This week we started implementing our application. We created a login/registration page and connected the database with the backend. We can read and write new data to it. We have also implemented a new user registration/login through the application page and saving it to our database.
-## Week 4:
+### Week 4:
 Event Page - Adding events
 - This week we started creating function for adding new events to aour app, in which users will can take part. We made site for it and  "easy" way ( we have to make it better in future ) for adding new event.  We also added information about strength of the password during registration on page.
 
-## Week 5:
+### Week 5:
 - Event Page - Adding people to events
 ---
 
-### Sprint 2
-##### Week 1:
+## Sprint 2
+### Week 1:
 - Expenses Page - Adding expenses to an event
 
-##### Week 2:
+### Week 2:
 - Expenses Page - types, describtions, amounts, and other features
 
-##### Week 3:
+### Week 3:
 - Summarizing the event, split expenses, send alert to event users
 
-##### Week 4:
+### Week 4:
 - Working demo
 
 ---
