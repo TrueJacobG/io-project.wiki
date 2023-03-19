@@ -9,13 +9,6 @@
 | auth/login | POST | email, auth_data | 200 {auth_data, username} or 404 {message} | used to login
 | auth/register | POST | username, email, auth_data | 200 {auth_data} or 409 {message} | used to register, add user to database
 
-#### User:
-| Link | Request Type | Body | Return | Info |
-| :---: | :---: | :---: | :---: | :---: |
-| user/:email | GET | - | 200 {username} or 404 {message} | check if user with that email exists in data base
-| user/delete | POST | email, auth_data | 200 {} or 404 {message} | check if user with that email exists in data base, then delete, delete every event that user owns, if user have unarchived events than delete user is not possible
-// TODO - user/info
-
 #### Event:
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
@@ -26,6 +19,13 @@
 | event/add/user | POST | id_event, email, auth_data, new_user_email | 200 {new_user_username} or 404 {message} | add user to event
 | event/delete/user | POST | id_event, email, auth_data, to_delete_user_email | 200 {} or 404 {message} | delete user from event
 | event/finish | POST | id_event, email, auth_data | 200 {} or 404 {message} | finish event, send summary email to every user, archive event
+
+#### User:
+| Link | Request Type | Body | Return | Info |
+| :---: | :---: | :---: | :---: | :---: |
+| user/:email | GET | - | 200 {username} or 404 {message} | check if user with that email exists in data base
+| user/delete | POST | email, auth_data | 200 {} or 404 {message} | check if user with that email exists in data base, then delete, delete every event that user owns, if user have unarchived events than delete user is not possible
+// TODO - user/info
 
 #### Expenses:
 | Link | Request Type | Body | Return | Info |
