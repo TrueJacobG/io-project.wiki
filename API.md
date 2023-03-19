@@ -13,7 +13,7 @@
 | Link | Request Type | Body | Return | Info |
 | :---: | :---: | :---: | :---: | :---: |
 | *event | POST | email, auth_data | 200 {events: list of user events} or 4XX {message} | get list of user events
-| *event/:id_event | POST | email, auth_data | 200 {name, desc} or 4XX {message} | get event by id
+| *event/:id_event | POST | email, auth_data | 200 {name, description} or 4XX {message} | get event by id
 | *event/add | POST | email, auth_data, name, describtion | 200 {id_event} or 4XX {message} | add event to database, add date before add to database
 | *event/delete | POST | id_event, email, auth_data | 200 {} or 4XX {message} | delete event from database # TO THINK OVER
 | *event/edit | PUT | id_event, email, auth_data, name, description | 200 {} or 4XX {message} | change event to new info
