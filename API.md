@@ -34,8 +34,6 @@
 #### TODO Expenses:
 | Link | Request Type | Body | Return | Error Response | Info |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| expense/add | POST | `{id_event, email, auth_data, name, amount, type, description}` | 200 {} | 4XX {message} | add expenses to the event, add date before add to database
-| expense/delete | POST | `{id_event, email, auth_data}` | 200 {} | 4XX {message} | delete expenses to the event
 
 ---
 
