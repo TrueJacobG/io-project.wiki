@@ -4,10 +4,10 @@
 ---
 
 #### Auth:
-| Link | Request Type | Body | Return | Info |
-| :---: | :---: | :---: | :---: | :---: |
-| auth/login | POST | email, auth_data | 200 {auth_data, username} or 404 {message} | used to login
-| auth/register | POST | username, email, auth_data | 200 {auth_data} or 409 {message} | used to register, add user to database
+| Link | Request Type | Body | Return | Error Response | Info |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| auth/login | GET | `email, auth_data` | 200 {auth_data, username} | 404 {message} | used to login
+| auth/register | GET | `username, email, auth_data` | 200 {auth_data} | 409 {message} | used to register, add user to database
 
 #### Event:
 | Link | Request Type | Body | Return | Info |
