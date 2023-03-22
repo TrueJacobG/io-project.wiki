@@ -6,8 +6,8 @@
 #### Auth:
 | Link | Request Type | Body | Return | Error Response | Info |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| auth/login    | GET | `{email, auth_data}`           | 200 `{auth_data, username}` | 404 `{message}` | login
-| auth/register | GET | `{email, auth_data, username}` | 200 `{auth_data}`           | 409 `{message}` | register, add user to database
+| *auth/login    | GET | `{email, auth_data}`           | 200 `{auth_data, username}` | 404 `{message}` | login
+| *auth/register | GET | `{email, auth_data, username}` | 200 `{auth_data}`           | 409 `{message}` | register, add user to database
 
 #### Event:
 | Link | Request Type | Body | Return | Error Response | Info |
