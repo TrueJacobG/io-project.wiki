@@ -1,8 +1,8 @@
 #### Auth:
 | Link | Request Type | Body | Return | Error Response | Info |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| *auth/login    | POST | `{email, auth_data}`           | 200 `{token, username}` | 404 `{message}` | login
-| *auth/register | POST | `{email, auth_data, username}` | 200 `{token}`           | 409 `{message}` | register, add user to database
+| auth/login    | POST | `{email, auth_data}`           | 200 `{token, username}` | 404 `{message}` | login
+| auth/register | POST | `{email, auth_data, username}` | 200 `{token}`           | 409 `{message}` | register, add user to database
 
 #### Event:
 | Link | Request Type | Body | Return | Error Response | Info |
