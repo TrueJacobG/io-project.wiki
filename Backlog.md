@@ -14,7 +14,9 @@
 
 - This week we started creating function for adding new events to aour app, in which users will can take part. We made site for it and  "easy" way ( we have to make it better in future ) for adding new event.  We also added information about strength of the password during registration on page.
 
-### Week 5: Event Page - Adding people to events
+### Week 5: Event Page - Adding people to events and logging in/out repair.
+
+- This week we repaired logging into our  application and we added logging out function. We also added functionary for creating events with description of it. We can also adding and deleting registered in app users to existing events.
 
 ---
 
