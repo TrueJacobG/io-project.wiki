@@ -2,6 +2,8 @@
 
 ---
 
+### USER:
+
 ### Validation
 
 #### (Firebase Auth - By Email)
@@ -25,4 +27,22 @@
 - password strong level: special chars, small big letters, numbers, length
 - hash password (SHA-512)
 
+---
+
+### EVENT:
+ - name
+ - description
+ - creator uid
+ - group of users
+ - list of expenses
+
+---
+
+### expense
+ - uniqe id
+ - creator
+ - name 
+ - description
+ - cost
+ - type
  
