@@ -18,18 +18,15 @@
 | event/:id_event/user | DELETE | `{user_email}` | 200 `{}`      | 404 `{message}` | delete user from event
 | | | | | | |
 | event/:id_event/finish | GET |  | 200 `{data}` | 404 `{message}` | finish event, send summary email to every user, archive event
+| | | | | | |
+| event/:id_event/expense | POST   | `{name, description, type, cash}` | 200 `{id_expense}` | 4XX `{message}` | add expense to event
+| event/:id_event/expense | DELETE | `{id_expense}`                    | 200 `{}`           | 4XX `{message}` | delete expense, only avent owner can delete expenses
 
 #### User:
 | Link | Request Type | Body | Return | Error Response | Info |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | user/:email | GET  |                  | 200 `{}` | 404 `{message}` | get user friends
 | user/:email | POST | `{friend_email}` | 200 `{}` | 404 `{message}` | add friend
-
-#### TODO Expenses:
-| Link | Request Type | Body | Return | Error Response | Info |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| event/:id_event/expense | POST   | `{name, description, type, cash}` | 200 `{id_expense}` | 4XX `{message}` | add expense to event
-| event/:id_event/expense | DELETE | `{id_expense}`                    | 200 `{}`           | 4XX `{message}` | delete expense, only avent owner can delete expenses
 
 ---
 
