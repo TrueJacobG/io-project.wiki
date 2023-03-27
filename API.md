@@ -7,15 +7,15 @@
 #### Event:
 | Link | Request Type | Body | Return | Error Response | Info |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| *event | GET  |  | 200 `{events}`   | 4XX `{message}` | get list of user events
-| *event | POST |  | 200 `{id_event}` | 4XX `{message}` | add event to database
+| event | GET  |  | 200 `{events}`   | 4XX `{message}` | get list of user events
+| event | POST |  | 200 `{id_event}` | 4XX `{message}` | add event to database
 | | | | | | |
-| *event/:id_event | GET    |                       | 200 `{name, description, users}` | 4XX `{message}` | get event
+| *event/:id_event | GET    |                       | 200 `{name, description, ***expenses***, users}` | 4XX `{message}` | get event
 | *event/:id_event | DELETE |                       | 200 `{}`                         | 4XX `{message}` | delete event
 | *event/:id_event | PUT    | `{name, description}` | 200 `{}`                         | 4XX `{message}` | change event
 | | | | | | |
-| *event/:id_event/user | POST   | `{user_email}` | 200 `{}`      | 404 `{message}` | add user to event
-| *event/:id_event/user | DELETE | `{user_email}` | 200 `{}`      | 404 `{message}` | delete user from event
+| event/:id_event/user | POST   | `{user_email}` | 200 `{}`      | 404 `{message}` | add user to event
+| event/:id_event/user | DELETE | `{user_email}` | 200 `{}`      | 404 `{message}` | delete user from event
 | | | | | | |
 | event/:id_event/finish | GET |  | 200 `{data}` | 404 `{message}` | finish event, send summary email to every user, archive event
 
@@ -28,6 +28,8 @@
 #### TODO Expenses:
 | Link | Request Type | Body | Return | Error Response | Info |
 | :---: | :---: | :---: | :---: | :---: | :---: |
+| event/:id_event/expense | POST   | `{name, description, type, cash}` | 200 `{id_expense}` | 4XX `{message}` | add expense to event
+| event/:id_event/expense | DELETE | `{id_expense}`                    | 200 `{}`           | 4XX `{message}` | delete expense, only avent owner can delete expenses
 
 ---
 
