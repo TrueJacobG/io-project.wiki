@@ -16,7 +16,7 @@
 
 ### Week 5: Event Page - Adding people to events and logging in/out repair.
 
-- This week we repaired logging into our  application and we added logging out function. We also added functionary for creating events with description of it. We can also adding and deleting registered in app users to existing events.
+- This week we repaired logging into our  application and we added logging out function. We also added functionary for creating events with description of it and showing them on user page. We can also adding and deleting registered in app users to existing events.
 
 ---
 
