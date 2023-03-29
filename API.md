@@ -46,4 +46,4 @@
 - * - new required
 - {example1, example2} - response type JSON with fields example1, example2
 - headers = {Authorization}
-- expense[] -> {name, description, type, cost, author}[]
+- expense[] -> {id_expense, name, description, type, cost, author}[]
