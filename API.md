@@ -18,7 +18,7 @@
 | event/:id_event/user | DELETE | `{user_email}` | 200 `{}` | 404 `{message}` | delete user from event
 | | | | | | |
 | *event/:id_event/expense | GET    |                                   | 200 `{expenses: expense[]}` | 4XX `{message}` | get event expenses
-| *event/:id_event/expense | POST   | `{name, description, type, cash}` | 200 `{id_expense, author, date}` | 4XX `{message}` | add expense to event
+| event/:id_event/expense | POST   | `{name, description, type, cash}` | 200 `{id_expense, author, date}` | 4XX `{message}` | add expense to event
 | *event/:id_event/expense | DELETE | `{id_expense}`                    | 200 `{}`           | 4XX `{message}` | delete expense, only event owner can delete expenses
 | event/:id_event/expense  | PUT   | `{id_expense, name, description, type, cash}` | 200 `{} | 4XX `{message}` | edit expense, only event owner can
 | | | | | | |
