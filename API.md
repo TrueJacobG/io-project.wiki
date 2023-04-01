@@ -11,7 +11,7 @@
 | event  | POST |  | 200 `{id_event}`                                   | 4XX `{message}` | add event to database
 | | | | | | |
 | *event/:id_event | GET    |                       | 200 `{name, description, users}` | 4XX `{message}` | get event
-| *event/:id_event | DELETE |                       | 200 `{}`                         | 4XX `{message}` | delete event
+| event/:id_event | DELETE |                       | 200 `{}`                         | 4XX `{message}` | delete event
 | *event/:id_event | PUT    | `{name, description}` | 200 `{}`                         | 4XX `{message}` | change event
 | | | | | | |
 | event/:id_event/user | POST   | `{user_email}` | 200 `{}` | 404 `{message}` | add user to event
