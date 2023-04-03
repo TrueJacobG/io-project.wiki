@@ -7,18 +7,18 @@
 #### Event:
 | Link | Request Type | Body | Return | Error Response | Info |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **event | GET  |  | 200 `{opened_events, user_events, invited_events}` | 4XX `{message}` | get list of user events
-| event  | POST |  | 200 `{id_event}`                                   | 4XX `{message}` | add event to database
+| **event | GET  |  | 200 `{opened_events, user_events, invited_events}` | 4XX `{message}` | get list of user events///status(open,closed)
+| *#event  | POST |  | 200 `{id_event}`                                   | 4XX `{message}` | add event to database///status(open,closed)
 | | | | | | |
 | *?event/:id_event | GET    |                       | 200 `{name, description, users}` | 4XX `{message}` | get event
 | event/:id_event | DELETE |                       | 200 `{}`                         | 4XX `{message}` | delete event
-| *event/:id_event | PUT    | `{name, description}` | 200 `{}`                         | 4XX `{message}` | change event
+| event/:id_event | PUT    | `{name, description}` | 200 `{}`                         | 4XX `{message}` | change event
 | | | | | | |
 | event/:id_event/user | POST   | `{user_email}` | 200 `{}` | 404 `{message}` | add user to event
 | event/:id_event/user | DELETE | `{user_email}` | 200 `{}` | 404 `{message}` | delete user from event
 | | | | | | |
-| event/:id_event/expense | GET    |                                   | 200 `{expenses: expense[]}` | 4XX `{message}` | get event expenses
-| event/:id_event/expense | POST   | `{name, description, type, cash}` | 200 `{id_expense, author, date}` | 4XX `{message}` | add expense to event
+| *#event/:id_event/expense | GET    |                                   | 200 `{expenses: expense[]}` | 4XX `{message}` | get event expenses
+| *#event/:id_event/expense | POST   | `{name, description, type, cash}` | 200 `{id_expense, author, date}` | 4XX `{message}` | add expense to event
 | event/:id_event/expense | DELETE | `{id_expense}`                    | 200 `{}`           | 4XX `{message}` | delete expense, only event owner can delete expenses
 | event/:id_event/expense  | PUT   | `{id_expense, name, description, type, cash}` | 200 `{} | 4XX `{message}` | edit expense, only event owner can
 | | | | | | |
