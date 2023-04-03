@@ -24,7 +24,7 @@
 ## Sprint 2
 ### Week 1: Expenses Page / Adding expenses to an event
  
-- We have already added expenses page to our app and we also can adding particular expenses with information who, when, for what paid. We have to add information about people for who expense was made, in next week.
+- We have already added expenses page to our app and we also can adding particular expenses with information who, when, for what paid ( user can choose expense cstegory from list ). We have to add information about people for who expense was made, in next week.
 
 ### Week 2:
 - Expenses Page - types, describtions, amounts, and other features
