@@ -10,6 +10,7 @@
 ### Week 3: Login Page and Register Page
 
 - This week we started implementing our application. We created a login/registration page and connected the database with the backend. We can read and write new data to it. We have also implemented a new user registration/login through the application page and saving it to our database.
+
 ### Week 4: Event Page - Adding events
 
 - This week we started creating function for adding new events to aour app, in which users will can take part. We made site for it and  "easy" way ( we have to make it better in future ) for adding new event.  We also added information about strength of the password during registration on page.
@@ -21,8 +22,9 @@
 ---
 
 ## Sprint 2
-### Week 1:
-- Expenses Page - Adding expenses to an event
+### Week 1: Expenses Page / Adding expenses to an event
+ 
+- We have already added expenses page to our app and we also can adding particular expenses with information who, when, for what paid. We have to add information about people for who expense was made, in next week.
 
 ### Week 2:
 - Expenses Page - types, describtions, amounts, and other features
