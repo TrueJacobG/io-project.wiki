@@ -49,4 +49,4 @@
 - expense[] -> {id_expense, name, description, type, cost, author, date, users}[]
 - users == [email]
 
-- expense -> users -> {email, value}[]
+- expense POST - type - users -> {email, value}[]
