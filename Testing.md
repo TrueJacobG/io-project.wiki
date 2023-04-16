@@ -6,7 +6,7 @@
 - Try to login user with wrong email address
 - Try to login user with wrong password
 ## Register
-- Register new user
+- Register new user using correct data format
 - Try to register without username
 - Try to register without email address
 - Try to register without password
