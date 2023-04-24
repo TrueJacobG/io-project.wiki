@@ -7,7 +7,8 @@
 #### Event:
 | Link | Request Type | Body | Return | Error Response | Info |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **event | GET  |  | 200 `{active_events, user_events, invited_events}` | 4XX `{message}` | get list of user events///status(open,closed)
+| **event | GET  |  | 200 `{my_events, invited_events}` | 4XX `{message}` | get list of user events (open)
+| **event/archived | GET  |  | 200 `{events}` | 4XX `{message}` | get list of user events (closed)
 | *#event  | POST |  | 200 `{id_event}`                                   | 4XX `{message}` | add event to database///status(open,closed)
 | | | | | | |
 | *?event/:id_event | GET    |                       | 200 `{name, description, users}` | 4XX `{message}` | get event
