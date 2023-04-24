@@ -24,7 +24,7 @@
 | event/:id_event/expense | DELETE | `{id_expense}`                    | 200 `{}`           | 4XX `{message}` | delete expense, only event owner can delete expenses
 | event/:id_event/expense  | PUT   | `{id_expense, name, description, type, cash}` | 200 `{} | 4XX `{message}` | edit expense, only event owner can
 | | | | | | |
-| event/:id_event/finish | GET |  | 200 `{data}` | 404 `{message}` | finish event, send summary email to every user, archive event
+| event/:id_event/finish | GET |  | 200 `{}` | 404 `{message}` | finish event, send summary email to every user, archive event
 
 #### User:
 | Link | Request Type | Body | Return | Error Response | Info |
