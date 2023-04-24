@@ -26,11 +26,15 @@
  
 - We have already added expenses page to our app and we also can adding particular expenses with information who, when, for what paid ( user can choose expense cstegory from list ). We have to add information about people for who expense was made, in next week.
 
-### Week 2:
-- Expenses Page - types, describtions, amounts, and other features
+### Week 2: Holidays
 
-### Week 3:
-- Summarizing the event, split expenses, send alert to event users
+
+### Week 3: Sharing expenses and logo project 
+- We add functionality of sharing expenses beetween event members when we adding new expense to event. We also create project of the logo and favicon.
+
+### Week 4 Information about expenses, logo on website and code cleaning 
+
+- We we add information about who how much money spend in each expense. We also add favicon and app logo to website, cleaned up our code to make it easier to read/work and we write all test for the parts of API which don't need a token.
 
 ### Week 4:
 - Working demo
