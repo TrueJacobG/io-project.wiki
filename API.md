@@ -16,7 +16,7 @@
 | event/:id_event | DELETE |                       | 200 `{}`                         | 4XX `{message}` | delete event
 | event/:id_event | PUT    | `{name, description}` | 200 `{}`                         | 4XX `{message}` | change event
 | | | | | | |
-| event/:id_event/user | POST   | `{email}` | 200 `{}` | 404 `{message}` | add user to event
+| event/:id_event/user | POST   | `{email}` | 200 `{username}` | 404 `{message}` | add user to event
 | event/:id_event/user | DELETE | `{email}` | 200 `{}` | 404 `{message}` | delete user from event
 | | | | | | |
 | *#event/:id_event/expense | GET    |                                   | 200 `{expenses: expense[]}` | 4XX `{message}` | get event expenses
