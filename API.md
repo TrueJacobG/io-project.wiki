@@ -3,13 +3,13 @@
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | auth/login    | POST | `{email, auth_data}`           | 200 `{token, username, email}` | 404 `{message}` | login
 | auth/register | POST | `{email, auth_data, username}` | 200 `{token}`           | 409 `{message}` | register, add user to database
-| *??auth/validate | POST | `{token}` | 200 `{}` | 404 `{message}` | used to validate token
+| auth/validate | POST | `{token}` | 200 `{}` | 404 `{message}` | used to validate token
 
 #### Event:
 | Link | Request Type | Body | Return | Error Response | Info |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **event | GET  |  | 200 `{my_events, invited_events}` | 4XX `{message}` | get list of user events (open)
-| **event/archived | GET  |  | 200 `{events}` | 4XX `{message}` | get list of user events (closed)
+| event | GET  |  | 200 `{my_events, invited_events}` | 4XX `{message}` | get list of user events (open)
+| event/archived | GET  |  | 200 `{events}` | 4XX `{message}` | get list of user events (closed)
 | event  | POST |  | 200 `{id_event}`                                   | 4XX `{message}` | 
 | | | | | | |
 | event/:id_event | GET    |                       | 200 `{name, description, users}` | 4XX `{message}` | get event
