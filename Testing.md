@@ -11,3 +11,5 @@
 - Try to register without email address
 - Try to register without password
 - Try to register using already used existing email address
+## Events
+- Get existing events with user token
