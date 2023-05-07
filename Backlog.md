@@ -36,8 +36,9 @@
 
 - We we add information about who how much money spend in each expense. We also add favicon and app logo to website, cleaned up our code to make it easier to read/work and we write all test for the parts of API which don't need a token.
 
-### Week 4:
-- Working demo
+### Week 5: Validation, membership events and check our app on mobile phone
+
+- This week we added validation to prevent adding our self to the exisiting event. We also created view of all events in which user take part ( earlier we could see only these events which we created ) it means we can also see events in which we are not owner but member. We checked too how how our application works on mobile device and write api tests for geting existing events.
 
 ---
 
