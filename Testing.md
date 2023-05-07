@@ -13,3 +13,7 @@
 - Try to register using already used existing email address
 ## Events
 - Get existing events with user token
+- Get all expenses
+- Add member to event
+- Delete member from event
+- Get particular event by id ( wrong id and right id )
