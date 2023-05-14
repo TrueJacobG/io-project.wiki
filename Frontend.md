@@ -9,7 +9,7 @@
 
 ---
 
-#### Fake api:
+#### Fake api (deprecated):
 - [Express][express]
 - [Json Db][jsondb]
 
