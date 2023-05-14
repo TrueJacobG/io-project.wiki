@@ -9,7 +9,7 @@
 | Link | Request Type | Body | Return | Error Response | Info |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | event | GET  |  | 200 `{my_events, invited_events}` | 4XX `{message}` | get list of user events (open)
-| event/archived | GET  |  | 200 `{events}` | 4XX `{message}` | get list of user events (closed)
+| event/archived | GET  |  | 200 `{archived_events}` | 4XX `{message}` | get list of user events (closed)
 | event  | POST |  | 200 `{id_event}`                                   | 4XX `{message}` | 
 | | | | | | |
 | event/:id_event | GET    |                       | 200 `{name, description, users}` | 4XX `{message}` | get event
