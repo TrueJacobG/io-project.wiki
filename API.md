@@ -25,6 +25,7 @@
 | event/:id_event/expense  | PUT   | `{id_expense, name, description, type, cash}` | 200 `{} | 4XX `{message}` | edit expense, only event owner can
 | | | | | | |
 | event/:id_event/finish | GET |  | 200 `{}` | 404 `{message}` | finish event, send summary email to every user, archive event
+| event/:id_event/finished_data | GET    | | 200 `{userCash}`| 404 `{message}` | gets summary data from event
 
 #### User:
 | Link | Request Type | Body | Return | Error Response | Info |
@@ -50,5 +51,6 @@
 - headers = {Authorization}
 - expense[] -> {id_expense, name, description, type, cost, author, date, users}[]
 - users == [{email, value}]
+- userCash = kto komu, nie pamietam dokladnego formatu
 
 - event id - GET - users == [{username, email}]
