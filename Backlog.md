@@ -44,10 +44,12 @@
 
 ### Sprint 3
 
-##### Week 1:
-- Add mobile support, Website looks better on mobile devices
+##### Week 1: Mobile view and functionalities, backend version end of event
 
-##### Week 2:
+- We add opurtinity to open our app on mobile device and we can also use al our app functionality like login/register/adding events etc. We also started creating end of event endpoint. For today we can see on the backend console end of event calculation about who have to pay to who and how much money.
+We also fixed some small bugs like bad response code or data founded during tests. In test section we repaired tests about deleting people from event.
+
+##### Week 2: End 
 - Testing
 
 ##### Week 3:
