@@ -52,7 +52,7 @@ We also fixed some small bugs like bad response code or data founded during test
 ##### Week 2: Finish event page, loading animation and icons
 
 
-- This week we added to our app page with information about finished event with calculated receivables for each event member. We also changed buttons with words for icon buttons to make more clear view of our app. We also added animation of loading page to made waiting time for respone more pleasing to the eye.
+- This week we added to our app page with information about finished event with calculated receivables for each event member. We also changed buttons with words for icon buttons to make more clear view of our app. We also added animation of loading page to made waiting time for respone more pleasing to the eye. We also writed test for archived events and for future endpoints finish/summary of event and PUT method for change information about existing expense.
 
 ##### Week 3:
 - Final result
