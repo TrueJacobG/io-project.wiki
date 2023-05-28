@@ -17,3 +17,13 @@
 - Add member to event
 - Delete member from event
 - Get particular event by id ( wrong id and right id )
+- Get archived events
+- Get finish of event **
+- Get summary of event **
+- Put event ( change name and desc of existing event )
+## Expense
+- Get all expense from event
+- Post expense to event ( with right data )
+- Post expense to event ( wrong data like bad email or no name/desc/value )
+- Put expense ( change name/desc of expense )
+- Delete expense from event
