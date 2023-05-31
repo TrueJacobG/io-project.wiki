@@ -24,7 +24,7 @@
 6. **type** : type of expense (food/entertaiment etc. )
 7. **map of users** : map in which each index hold id and value which member should pay for the expens
 
-## EXPENSE COLLECTION
+## SUMMARY COLLECTION
 - The summary collection is consisting from documents with unique id
 - Each document contain fields: 
 1. **map of receivables** : map in which each index hold id and value of which member must to pay to other member how much money
