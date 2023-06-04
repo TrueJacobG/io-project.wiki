@@ -54,6 +54,6 @@ We also fixed some small bugs like bad response code or data founded during test
 
 - This week we added to our app page with information about finished event with calculated receivables for each event member. We also changed buttons with words for icon buttons to make more clear view of our app. We also added animation of loading page to made waiting time for respone more pleasing to the eye. We also writed test for archived events and for future endpoints finish/summary of event and PUT method for change information about existing expense.
 
-##### Week 3:
-- Final result
-- Fully functioned app
+##### Week 3: Final result, summary
+
+- In this week we focused on ending summary endpoint. Each user which have to pay to other member of the event can click button which mean he paid money, when he did it person which should get money can confirm this operation whats mean delete information about receivable from data base. We also written tests of it, repaired GET summary tests and GET finish test.
