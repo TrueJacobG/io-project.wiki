@@ -18,8 +18,9 @@
 - Delete member from event
 - Get particular event by id ( wrong id and right id )
 - Get archived events
-- Get finish of event **
-- Get summary of event **
+- Get finish of event
+- Get summary of event
+- Post summary ( when user paid money to other user )
 - Put event ( change name and desc of existing event )
 ## Expense
 - Get all expense from event
