@@ -43,17 +43,18 @@
 ---
 
 ### Sprint 3
+#### Week 1: Mobile view and functionalities, backend version end of event
 
-##### Week 1: Mobile view and functionalities, backend version end of event
 
 - We add opurtinity to open our app on mobile device and we can also use all our app functionality like login/register/adding events etc. We also started creating end of event endpoint. For today we can see on the backend console end of event calculation about who have to pay to who and how much money.
 We also fixed some small bugs like bad response code or data founded during tests. In test section we repaired tests about deleting people from event.
 
-##### Week 2: Finish event page, loading animation and icons
+#### Week 2: Finish event page, loading animation and icons
 
 
 - This week we added to our app page with information about finished event with calculated receivables for each event member. We also changed buttons with words for icon buttons to make more clear view of our app. We also added animation of loading page to made waiting time for respone more pleasing to the eye. We also writed test for archived events and for future endpoints finish/summary of event and PUT method for change information about existing expense.
 
-##### Week 3: Final result, summary
+#### Week 3: Final result, summary
+
 
 - In this week we focused on ending summary endpoint. Each user which have to pay to other member of the event can click button which mean he paid money, when he did it person which should get money can confirm this operation whats mean delete information about receivable from data base. We also written tests of it, repaired GET summary tests and GET finish test.
